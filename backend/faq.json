@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "category": "Artificial Intelligence",
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence (AI) refers to the simulation of human intelligence processes by machines, especially computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using rules to reach approximate or definite conclusions), and self-correction."
+  },
+  {
+    "id": 2,
+    "category": "Artificial Intelligence",
+    "question": "What is the difference between Narrow AI and General AI?",
+    "answer": "Narrow AI (or Weak AI) is designed and trained for a particular task, such as virtual assistants or facial recognition. General AI (or Strong AI) is a theoretical form of AI where a machine possesses cognitive abilities similar to a human, allowing it to solve any intellectual problem."
+  },
+  {
+    "id": 3,
+    "category": "Artificial Intelligence",
+    "question": "What are some real-world applications of AI?",
+    "answer": "AI is widely used in various domains including healthcare (for diagnostics), finance (for algorithmic trading and fraud detection), e-commerce (for personalized recommendations), autonomous driving, robotics, and customer service (via smart chatbots)."
+  },
+  {
+    "id": 4,
+    "category": "Artificial Intelligence",
+    "question": "What is the Turing Test in AI?",
+    "answer": "The Turing Test, developed by Alan Turing in 1950, is a method of inquiry in artificial intelligence for determining whether or not a computer is capable of thinking like a human being. It involves a human evaluator who chats with a machine and a human and must distinguish between them."
+  },
+  {
+    "id": 5,
+    "category": "Artificial Intelligence",
+    "question": "What is deep learning and how does it relate to AI?",
+    "answer": "Deep learning is a subset of machine learning, which is a subset of AI. It uses multi-layered artificial neural networks (hence 'deep') to mimic the human brain in learning patterns from unstructured data like images, audio, and text."
+  },
+  {
+    "id": 6,
+    "category": "Artificial Intelligence",
+    "question": "What are neural networks?",
+    "answer": "Neural networks are computational models inspired by the structure and function of biological brains. They consist of interconnected nodes (neurons) organized in layers (input, hidden, and output layers) that process input data and learn to make predictions or decisions."
+  },
+  {
+    "id": 7,
+    "category": "Artificial Intelligence",
+    "question": "What is Natural Language Processing (NLP)?",
+    "answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that helps computers understand, interpret, and manipulate human language. NLP draws from many disciplines, including computer science and computational linguistics."
+  },
+  {
+    "id": 8,
+    "category": "Artificial Intelligence",
+    "question": "What are generative AI models?",
+    "answer": "Generative AI refers to algorithms (such as GPT-4, DALL-E, or Midjourney) that can be used to create new content, including text, audio, images, code, and simulations, based on the training data they have seen."
+  },
+  {
+    "id": 9,
+    "category": "Artificial Intelligence",
+    "question": "What is computer vision?",
+    "answer": "Computer vision is a field of artificial intelligence that enables computers and systems to derive meaningful information from digital images, videos, and other visual inputs, and take actions or make recommendations based on that information."
+  },
+  {
+    "id": 10,
+    "category": "Machine Learning",
+    "question": "What is Machine Learning (ML)?",
+    "answer": "Machine Learning is a subset of AI that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. It focuses on the development of computer programs that can access data and use it to learn for themselves."
+  },
+  {
+    "id": 11,
+    "category": "Machine Learning",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning uses labeled training data to learn mapping functions from input to output variables (e.g., classification, regression). Unsupervised learning models analyze unlabeled data to discover hidden patterns or groupings on their own (e.g., clustering, association)."
+  },
+  {
+    "id": 12,
+    "category": "Machine Learning",
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is an area of machine learning concerned with how intelligent agents ought to take actions in an environment to maximize the notion of cumulative reward. The agent learns by trial and error through feedback from its actions."
+  },
+  {
+    "id": 13,
+    "category": "Machine Learning",
+    "question": "What is overfitting in machine learning, and how can it be prevented?",
+    "answer": "Overfitting occurs when an ML model learns the training data too well, including its noise and outliers, causing it to perform poorly on unseen data. It can be prevented by using cross-validation, simplifying the model, gathering more training data, or applying regularization techniques."
+  },
+  {
+    "id": 14,
+    "category": "Machine Learning",
+    "question": "What is underfitting in machine learning?",
+    "answer": "Underfitting happens when a machine learning model is too simple to capture the underlying trend of the data. It leads to poor performance on both the training set and new, unseen datasets."
+  },
+  {
+    "id": 15,
+    "category": "Machine Learning",
+    "question": "What is a decision tree?",
+    "answer": "A decision tree is a supervised learning algorithm used for both classification and regression tasks. It is structured like a flowchart, where each internal node represents a test on an attribute, each branch represents an outcome of the test, and each leaf node represents a class label or continuous value."
+  },
+  {
+    "id": 16,
+    "category": "Machine Learning",
+    "question": "What is gradient descent?",
+    "answer": "Gradient descent is an optimization algorithm used to minimize a loss function by iteratively moving in the direction of the steepest descent, defined by the negative of the gradient. It helps update the weights and parameters of models (like neural networks) to achieve minimal error."
+  },
+  {
+    "id": 17,
+    "category": "Machine Learning",
+    "question": "What is the difference between classification and regression?",
+    "answer": "Classification tasks predict a discrete, categorical label or class (e.g., identifying whether an email is spam or not). Regression tasks predict a continuous, numerical value (e.g., forecasting house prices based on features like area and location)."
+  },
+  {
+    "id": 18,
+    "category": "Machine Learning",
+    "question": "What is cross-validation in ML?",
+    "answer": "Cross-validation is a statistical resampling method used to evaluate a machine learning model's performance. It involves dividing the dataset into multiple subsets (folds), training the model on some folds, and testing it on the remaining fold, rotating this process to ensure every data point is tested."
+  },
+  {
+    "id": 19,
+    "category": "Python Programming",
+    "question": "What is Python and why is it popular?",
+    "answer": "Python is a high-level, interpreted, general-purpose programming language. It is popular because of its clean, readable syntax, versatility (web dev, AI, data science, automation), large supportive community, and rich ecosystem of pre-built libraries and frameworks."
+  },
+  {
+    "id": 20,
+    "category": "Python Programming",
+    "question": "What are the key differences between list and tuple in Python?",
+    "answer": "Lists are mutable, meaning their elements can be modified, added, or deleted after creation, and they are defined with square brackets `[]`. Tuples are immutable (cannot be changed after creation), defined with parentheses `()`, and are generally faster and use less memory."
+  },
+  {
+    "id": 21,
+    "category": "Python Programming",
+    "question": "What is a decorator in Python?",
+    "answer": "A decorator in Python is a design pattern that allows you to modify or extend the behavior of a function or class without permanently modifying its code. Decorators are represented by the `@decorator_name` syntax placed above the function definition."
+  },
+  {
+    "id": 22,
+    "category": "Python Programming",
+    "question": "What is PEP 8?",
+    "answer": "PEP 8 is the official Style Guide for Python Code. It provides guidelines and best practices on how to write highly readable and clean Python code, covering naming conventions, indentation, code layout, comments, and line length (typically maximum 79 characters)."
+  },
+  {
+    "id": 23,
+    "category": "Python Programming",
+    "question": "How is memory managed in Python?",
+    "answer": "Memory in Python is managed automatically via private heap space, which stores all objects and data structures. Python's built-in memory manager handles allocation, and it uses reference counting and a garbage collector to reclaim memory from unused objects."
+  },
+  {
+    "id": 24,
+    "category": "Python Programming",
+    "question": "What is the difference between deep copy and shallow copy in Python?",
+    "answer": "A shallow copy creates a new object but fills it with references to the child objects of the original. Modifying a nested list in a shallow copy will affect the original. A deep copy recursively copies everything, meaning changes in the copied object will never affect the original."
+  },
+  {
+    "id": 25,
+    "category": "Python Programming",
+    "question": "What are Python generators and yield statements?",
+    "answer": "Generators are functions that return an iterator using the `yield` keyword instead of `return`. They generate values on-the-fly and suspends state between executions, which makes them highly memory-efficient when dealing with large datasets."
+  },
+  {
+    "id": 26,
+    "category": "Python Programming",
+    "question": "What is a lambda function in Python?",
+    "answer": "A lambda function is a small, anonymous, one-line function defined with the `lambda` keyword. It can take any number of arguments but can only have a single expression, which is evaluated and returned. Syntax: `lambda arguments: expression`."
+  },
+  {
+    "id": 27,
+    "category": "Python Programming",
+    "question": "How do you handle exceptions in Python?",
+    "answer": "Exceptions in Python are handled using the `try-except` block. You place code that might throw an error inside the `try` block and write handling logic in the `except` block. You can also use `else` for code to run if no errors occur, and `finally` for code that runs regardless."
+  },
+  {
+    "id": 28,
+    "category": "Web Development",
+    "question": "What is the difference between frontend and backend development?",
+    "answer": "Frontend development deals with the client-side of the application\u2014what users see and interact with (HTML, CSS, JavaScript, React). Backend development deals with the server-side\u2014data processing, API endpoints, server logic, database management, and authentication."
+  },
+  {
+    "id": 29,
+    "category": "Web Development",
+    "question": "What is responsive web design?",
+    "answer": "Responsive web design is an approach to web development that suggests design and development should respond to the user's behavior and environment based on screen size, platform, and orientation. It uses flexible grids, fluid layouts, and CSS media queries."
+  },
+  {
+    "id": 30,
+    "category": "Web Development",
+    "question": "What is a REST API?",
+    "answer": "A REST (Representational State Transfer) API is an architectural style for designing networked applications. It relies on a stateless, client-server communication protocol, almost always HTTP, and uses standard HTTP methods like GET, POST, PUT, and DELETE to manipulate resources."
+  },
+  {
+    "id": 31,
+    "category": "Web Development",
+    "question": "What is the difference between HTTP GET and POST requests?",
+    "answer": "GET requests are used to retrieve data from a server and append parameters directly in the URL query string (should be idempotent). POST requests are used to send data to a server to create or update resources, transmitting data securely in the request body."
+  },
+  {
+    "id": 32,
+    "category": "Web Development",
+    "question": "What is a Single Page Application (SPA)?",
+    "answer": "A Single Page Application (SPA) is a web application or website that interacts with the user by dynamically rewriting the current web page with new data from the web server, instead of the default method of a browser loading entire new pages."
+  },
+  {
+    "id": 33,
+    "category": "Web Development",
+    "question": "What is the purpose of React JS?",
+    "answer": "React JS is a popular open-source JavaScript library developed by Meta (Facebook) for building user interfaces, especially for single-page applications. It allows developers to create reusable UI components, manage state effectively, and updates views efficiently using a virtual DOM."
+  },
+  {
+    "id": 34,
+    "category": "Web Development",
+    "question": "What is the DOM (Document Object Model)?",
+    "answer": "The DOM is a programming interface for web documents. It represents the page as a hierarchical tree of nodes, allowing programming languages (like JavaScript) to access and modify the document structure, style, and content dynamically."
+  },
+  {
+    "id": 35,
+    "category": "Web Development",
+    "question": "What is CSS Grid and Flexbox?",
+    "answer": "Flexbox (Flexible Box Layout) is a one-dimensional layout model suited for aligning elements in a single row or column. CSS Grid is a two-dimensional layout model designed to handle both rows and columns simultaneously, allowing for complex web structures."
+  },
+  {
+    "id": 36,
+    "category": "Web Development",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "answer": "SQL databases are relational, table-based, have a predefined schema, and use Structured Query Language (SQL) for data manipulation (e.g., PostgreSQL, SQLite). NoSQL databases are non-relational, document-based or key-value-based, have dynamic schemas, and are optimized for unstructured data (e.g., MongoDB)."
+  },
+  {
+    "id": 37,
+    "category": "Data Science",
+    "question": "What is Data Science?",
+    "answer": "Data Science is an interdisciplinary field that uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data. It combines domain expertise, programming skills, and mathematics/statistics."
+  },
+  {
+    "id": 38,
+    "category": "Data Science",
+    "question": "What are the main steps in a data science project?",
+    "answer": "The typical pipeline includes: 1) Business understanding and defining the problem, 2) Data acquisition, 3) Data cleaning and preprocessing, 4) Exploratory Data Analysis (EDA), 5) Model building and evaluation, 6) Model deployment, and 7) Monitoring and maintenance."
+  },
+  {
+    "id": 39,
+    "category": "Data Science",
+    "question": "What is the difference between Data Science and Data Analytics?",
+    "answer": "Data Science is a broader term focusing on building predictive models, designing new algorithms, and discovering new questions from data. Data Analytics focuses on analyzing historical data to answer specific questions, identify trends, and generate insights for business decisions."
+  },
+  {
+    "id": 40,
+    "category": "Data Science",
+    "question": "What is exploratory data analysis (EDA)?",
+    "answer": "Exploratory Data Analysis (EDA) is an approach to analyzing datasets to summarize their main characteristics, often with visual methods. It helps discover patterns, spot anomalies, test hypotheses, and check assumptions before formal modeling."
+  },
+  {
+    "id": 41,
+    "category": "Data Science",
+    "question": "What is a confusion matrix?",
+    "answer": "A confusion matrix is a table layout that allows visualization of the performance of an algorithm, typically in supervised classification. It compares the actual target values with those predicted by the machine learning model, showing true positives, true negatives, false positives, and false negatives."
+  },
+  {
+    "id": 42,
+    "category": "Data Science",
+    "question": "What is the bias-variance tradeoff?",
+    "answer": "The bias-variance tradeoff is a central problem in supervised learning. Bias is error from erroneous assumptions in the model (leads to underfitting). Variance is error from sensitivity to small fluctuations in the training set (leads to overfitting). The goal is to minimize both."
+  },
+  {
+    "id": 43,
+    "category": "Data Science",
+    "question": "What is feature engineering?",
+    "answer": "Feature engineering is the process of using domain knowledge to extract new variables (features) from raw data that help machine learning algorithms learn more effectively, thereby increasing the model's accuracy and performance."
+  },
+  {
+    "id": 44,
+    "category": "Data Science",
+    "question": "What are outliers and how do you handle them?",
+    "answer": "Outliers are data points that differ significantly from other observations in a dataset. They can be handled by deleting them (if they are errors), transforming the data (e.g., log transformation), capping them (using IQR thresholds), or using models that are robust to outliers."
+  },
+  {
+    "id": 45,
+    "category": "Data Science",
+    "question": "What is standard scaling or normalization?",
+    "answer": "Standard scaling (or standardization) rescales data features so they have a mean of 0 and standard deviation of 1. Normalization rescales features to a range, typically [0, 1]. Both prevent features with larger numeric values from dominating optimization algorithms."
+  },
+  {
+    "id": 46,
+    "category": "Internship Information",
+    "question": "What internships do you offer?",
+    "answer": "We offer structured internships in Artificial Intelligence (AI), Machine Learning (ML), Data Science, Python Backend Development, and Modern Web Development. Interns work on real-world projects and build production-grade systems."
+  },
+  {
+    "id": 47,
+    "category": "Internship Information",
+    "question": "How long does the AI/ML internship last?",
+    "answer": "Our standard internship programs last for 8 to 12 weeks, depending on the track and project scope. We also offer extended 6-month programs for students completing university thesis requirements."
+  },
+  {
+    "id": 48,
+    "category": "Internship Information",
+    "question": "Is this internship paid or unpaid?",
+    "answer": "Our internships are paid programs. Selected interns receive a monthly stipend along with performance-based bonuses, learning resource subscriptions, and a certificate of completion."
+  },
+  {
+    "id": 49,
+    "category": "Internship Information",
+    "question": "What are the eligibility criteria for the internship?",
+    "answer": "We welcome applications from students pursuing Computer Science, Data Science, or related technical degrees, as well as self-taught programmers. Basic programming knowledge in Python/JavaScript and a strong passion for technology are required."
+  },
+  {
+    "id": 50,
+    "category": "Internship Information",
+    "question": "How do I apply for an internship?",
+    "answer": "You can apply by visiting our careers portal, filling out the application form, uploading your resume, and submitting links to your portfolio or GitHub profile. Shortlisted candidates will be invited for a technical assessment and interview."
+  },
+  {
+    "id": 51,
+    "category": "Internship Information",
+    "question": "Will I get a certificate after completing the internship?",
+    "answer": "Yes, all successful interns receive a Certificate of Internship Completion, along with a comprehensive Letter of Recommendation (LOR) detailng their contributions and projects."
+  },
+  {
+    "id": 52,
+    "category": "Internship Information",
+    "question": "Are there placement opportunities after the internship?",
+    "answer": "Yes, high-performing interns are frequently considered for Pre-Placement Offers (PPOs) for full-time roles, including Junior Software Developer, Machine Learning Associate, or Associate Data Scientist."
+  },
+  {
+    "id": 53,
+    "category": "Internship Information",
+    "question": "What kind of projects will I work on during the internship?",
+    "answer": "You will work on full-scale industry projects such as NLP chatbot integrations, automated recommendation engines, responsive single-page applications, translation APIs, and dashboard analytics tools."
+  },
+  {
+    "id": 54,
+    "category": "Internship Information",
+    "question": "Is the internship remote or on-site?",
+    "answer": "We offer both remote and hybrid options. Remote interns collaborate using Slack, GitHub, and Zoom. Hybrid interns work out of our head office 2 days a week, allowing for direct face-to-face mentorship."
+  }
+]

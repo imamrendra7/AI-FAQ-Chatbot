@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI FAQ Chatbot - Smart Assistant & Admin Dashboard</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Animated Background Shapes -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <div class="app-container">
+    
+    <!-- Left Sidebar: Controls & Suggestions -->
+    <aside class="sidebar glass">
+      <div class="sidebar-header">
+        <div class="bot-logo-wrapper">
+          <div class="bot-ring"></div>
+          <div class="bot-icon">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+        </div>
+        <div class="sidebar-brand">
+          <h1>AI FAQ Bot</h1>
+          <span class="status-badge"><span class="pulse-dot"></span>Online</span>
+        </div>
+      </div>
+
+      <!-- Quick Stats / Analytics (Bonus) -->
+      <div class="stats-deck glass-inner">
+        <div class="stat-item">
+          <span class="stat-val" id="stat-total-faqs">54</span>
+          <span class="stat-lbl">FAQ Corpus</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-val" id="stat-queries-served">0</span>
+          <span class="stat-lbl">Queries</span>
+        </div>
+      </div>
+
+      <!-- Quick Configuration Settings -->
+      <div class="sidebar-section">
+        <h3>Controls & Audio</h3>
+        <div class="control-grid">
+          <!-- Theme Toggle -->
+          <button class="control-btn" id="theme-toggle" title="Toggle Light/Dark Theme">
+            <i class="fa-solid fa-moon"></i>
+            <span>Theme</span>
+          </button>
+          
+          <!-- Voice Output Toggle -->
+          <button class="control-btn" id="tts-toggle" title="Toggle Bot Speech (Text-to-Speech)">
+            <i class="fa-solid fa-volume-xmark"></i>
+            <span>Speech</span>
+          </button>
+
+          <!-- Clear Chat -->
+          <button class="control-btn" id="clear-chat-btn" title="Clear Chat History">
+            <i class="fa-solid fa-trash-can"></i>
+            <span>Clear</span>
+          </button>
+
+          <!-- Export History -->
+          <button class="control-btn" id="export-chat-btn" title="Export Chat History">
+            <i class="fa-solid fa-file-export"></i>
+            <span>Export</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Suggested Question Categories -->
+      <div class="sidebar-section">
+        <h3>Explore Topics</h3>
+        <div class="category-chips">
+          <button class="chip active" data-category="all">All Topics</button>
+          <button class="chip" data-category="Artificial Intelligence">AI</button>
+          <button class="chip" data-category="Machine Learning">ML</button>
+          <button class="chip" data-category="Python Programming">Python</button>
+          <button class="chip" data-category="Web Development">Web Dev</button>
+          <button class="chip" data-category="Data Science">Data Sci</button>
+          <button class="chip" data-category="Internship Information">Internship</button>
+        </div>
+      </div>
+
+      <!-- Interactive Suggestions -->
+      <div class="sidebar-section scrollable-suggestions-wrapper">
+        <h3>Suggested Questions</h3>
+        <div class="suggested-list" id="suggested-questions-container">
+          <!-- Filled dynamically via script.js -->
+        </div>
+      </div>
+
+      <!-- Admin Panel Trigger -->
+      <div class="sidebar-footer">
+        <button class="admin-trigger-btn glass-inner" id="admin-panel-toggle">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Admin FAQ Control</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Right Area: Chat Panel -->
+    <main class="chat-panel glass">
+      
+      <!-- Chat Header -->
+      <header class="chat-header">
+        <div class="chat-header-info">
+          <div class="header-avatar">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div>
+            <h2>Assistant Alpha</h2>
+            <p>Powered by NLP (TF-IDF & Cosine Similarity)</p>
+          </div>
+        </div>
+        
+        <!-- FAQ Search bar (quick check) -->
+        <div class="search-faq-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="quick-faq-search" placeholder="Search FAQ database...">
+          <div class="search-dropdown glass hidden" id="quick-search-results">
+            <!-- Search autocomplete dropdown results -->
+          </div>
+        </div>
+      </header>
+
+      <!-- Messages Stream -->
+      <div class="chat-messages" id="chat-messages-container">
+        <!-- Welcoming Message -->
+        <div class="message bot-message">
+          <div class="message-avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="message-content-wrapper">
+            <div class="message-bubble">
+              <p>Hi! I'm your AI FAQ Assistant. Ask me anything about AI, Machine Learning, Python Programming, Web Development, Data Science, or Internships. You can click on the suggested chips or type a question below!</p>
+            </div>
+            <span class="message-time">Just Now</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="typing-indicator-wrapper hidden" id="typing-indicator">
+        <div class="message bot-message">
+          <div class="message-avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="message-content-wrapper">
+            <div class="message-bubble typing-bubble">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input Footer -->
+      <footer class="chat-footer">
+        <form id="chat-form" class="chat-input-form">
+          <!-- Voice Input Button -->
+          <button type="button" class="action-circle-btn" id="voice-input-btn" title="Speak to the Bot">
+            <i class="fa-solid fa-microphone"></i>
+          </button>
+          
+          <!-- TextInput -->
+          <div class="input-wrapper">
+            <input type="text" id="chat-input" placeholder="Type a message or question here..." autocomplete="off">
+            <div class="input-char-indicator" id="listening-indicator" style="display: none;">
+              <span class="recording-pulse"></span> Listening...
+            </div>
+          </div>
+
+          <!-- Send Button -->
+          <button type="submit" class="send-btn" id="send-message-btn">
+            <span>Send</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </footer>
+    </main>
+
+  </div>
+
+  <!-- Admin Panel Overlay (Modal) -->
+  <div class="admin-modal-overlay hidden" id="admin-modal">
+    <div class="admin-modal-content glass">
+      
+      <header class="admin-modal-header">
+        <div class="header-title">
+          <i class="fa-solid fa-sliders"></i>
+          <h2>FAQ Database Control Center</h2>
+        </div>
+        <button class="close-modal-btn" id="admin-close-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </header>
+
+      <div class="admin-modal-body">
+        
+        <!-- Form to Add/Edit FAQs -->
+        <section class="admin-form-section glass-inner">
+          <h3 id="form-action-title">Create New FAQ</h3>
+          <form id="faq-admin-form" class="admin-faq-form">
+            <!-- Hidden input for ID when editing -->
+            <input type="hidden" id="faq-edit-id" value="">
+            
+            <div class="form-row">
+              <div class="form-group flex-2">
+                <label for="faq-question">Question</label>
+                <input type="text" id="faq-question" placeholder="Enter FAQ question..." required>
+              </div>
+              <div class="form-group flex-1">
+                <label for="faq-category">Category</label>
+                <select id="faq-category" required>
+                  <option value="" disabled selected>Select Category</option>
+                  <option value="Artificial Intelligence">Artificial Intelligence</option>
+                  <option value="Machine Learning">Machine Learning</option>
+                  <option value="Python Programming">Python Programming</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Data Science">Data Science</option>
+                  <option value="Internship Information">Internship Information</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="faq-answer">Answer</label>
+              <textarea id="faq-answer" rows="3" placeholder="Enter FAQ answer details..." required></textarea>
+            </div>
+            
+            <div class="form-actions">
+              <button type="button" class="btn btn-secondary" id="faq-form-reset" style="display: none;">Cancel Edit</button>
+              <button type="submit" class="btn btn-primary" id="faq-form-submit">
+                <i class="fa-solid fa-plus"></i> <span id="submit-btn-text">Add FAQ</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Admin Table & Operations Deck -->
+        <section class="admin-table-section">
+          <div class="table-controls">
+            <!-- Table Search -->
+            <div class="table-search-bar glass-inner">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="admin-faq-search" placeholder="Search FAQs by question, answer, category...">
+            </div>
+            
+            <!-- JSON Bulk Upload -->
+            <div class="file-upload-wrapper glass-inner">
+              <label for="faq-file-upload" class="file-upload-label">
+                <i class="fa-solid fa-file-arrow-up"></i>
+                <span>Upload FAQs (JSON)</span>
+              </label>
+              <input type="file" id="faq-file-upload" accept=".json">
+            </div>
+          </div>
+
+          <!-- FAQ Grid/Table list -->
+          <div class="faq-table-container">
+            <table class="faq-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Category</th>
+                  <th>Question</th>
+                  <th>Answer</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-faq-table-body">
+                <!-- Populated dynamically via script.js -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast-notification" id="toast">
+    <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+    <div class="toast-message">Success! Action completed.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
